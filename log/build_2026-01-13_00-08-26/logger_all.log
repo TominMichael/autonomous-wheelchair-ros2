@@ -1,0 +1,368 @@
+[0.073s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--cmake-args', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '--packages-select', 'wheelchair']
+[0.073s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['wheelchair'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7c9967923dc0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c9967aadb10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c9967aadb10>>)
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.253s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tomin/wheelchair_ws/src'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'ignore_ament_install'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extensions ['colcon_pkg']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'colcon_pkg'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extensions ['colcon_meta']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'colcon_meta'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extensions ['ros']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'ros'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extensions ['cmake', 'python']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'cmake'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'python'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extensions ['python_setup_py']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(bot) by extension 'python_setup_py'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'ignore'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'ignore_ament_install'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extensions ['colcon_pkg']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'colcon_pkg'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extensions ['colcon_meta']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'colcon_meta'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extensions ['ros']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'ros'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extensions ['cmake', 'python']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'cmake'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'python'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extensions ['python_setup_py']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent) by extension 'python_setup_py'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extension 'ignore'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extension 'ignore_ament_install'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extensions ['colcon_pkg']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extension 'colcon_pkg'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extensions ['colcon_meta']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extension 'colcon_meta'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extensions ['ros']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/micro_ros_agent) by extension 'ros'
+[0.277s] DEBUG:colcon.colcon_core.package_identification:Package 'micro_ros_agent/micro_ros_agent' with type 'ros.ament_cmake' and name 'micro_ros_agent'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extensions ['colcon_pkg']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'colcon_pkg'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'ros'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extensions ['cmake', 'python']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'cmake'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'python'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extensions ['python_setup_py']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap) by extension 'python_setup_py'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'ros'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extensions ['cmake', 'python']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'cmake'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'python'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extensions ['python_setup_py']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/hooks) by extension 'python_setup_py'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'ros'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extensions ['cmake', 'python']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'cmake'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'python'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extensions ['python_setup_py']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_agent/snap/local) by extension 'python_setup_py'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_msgs) by extension 'ros'
+[0.279s] DEBUG:colcon.colcon_core.package_identification:Package 'micro_ros_msgs' with type 'ros.ament_cmake' and name 'micro_ros_msgs'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(micro_ros_setup) by extension 'ros'
+[0.280s] DEBUG:colcon.colcon_core.package_identification:Package 'micro_ros_setup' with type 'ros.ament_cmake' and name 'micro_ros_setup'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(sllidar_ros2) by extension 'ros'
+[0.281s] DEBUG:colcon.colcon_core.package_identification:Package 'sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'ros'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extensions ['cmake', 'python']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'cmake'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'python'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extensions ['python_setup_py']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(temp_repo_check) by extension 'python_setup_py'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchair) by extension 'ros'
+[0.282s] DEBUG:colcon.colcon_core.package_identification:Package 'wheelchair' with type 'ros.ament_cmake' and name 'wheelchair'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extensions ['ignore', 'ignore_ament_install']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'ignore'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'colcon_pkg'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extensions ['colcon_meta']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'colcon_meta'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extensions ['ros']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'ros'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extensions ['cmake', 'python']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'cmake'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'python'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extensions ['python_setup_py']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol) by extension 'python_setup_py'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extensions ['ignore', 'ignore_ament_install']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'ignore'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'ros'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extensions ['cmake', 'python']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'cmake'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'python'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extensions ['python_setup_py']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/config) by extension 'python_setup_py'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'ignore_ament_install'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extensions ['colcon_pkg']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'ros'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extensions ['cmake', 'python']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'cmake'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'python'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extensions ['python_setup_py']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/include) by extension 'python_setup_py'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'ignore_ament_install'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extensions ['colcon_pkg']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'ros'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extensions ['cmake', 'python']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'cmake'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'python'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extensions ['python_setup_py']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/launch) by extension 'python_setup_py'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'ignore_ament_install'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extensions ['colcon_pkg']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extensions ['cmake', 'python']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'cmake'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'python'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extensions ['python_setup_py']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib) by extension 'python_setup_py'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extensions ['cmake', 'python']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'cmake'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'python'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extensions ['python_setup_py']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/lib/motor_control) by extension 'python_setup_py'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extensions ['cmake', 'python']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'cmake'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'python'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extensions ['python_setup_py']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/src) by extension 'python_setup_py'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extensions ['cmake', 'python']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'cmake'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'python'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extensions ['python_setup_py']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(wheelchaircontrol/test) by extension 'python_setup_py'
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.298s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'micro_ros_msgs' in 'micro_ros_msgs'
+[0.299s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'micro_ros_setup' in 'micro_ros_setup'
+[0.299s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'sllidar_ros2' in 'sllidar_ros2'
+[0.299s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'micro_ros_agent' in 'micro_ros_agent/micro_ros_agent'
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.301s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 434 installed packages in /opt/ros/humble
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'cmake_target' from command line to 'None'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'cmake_clean_cache' from command line to 'False'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'cmake_clean_first' from command line to 'False'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'cmake_force_configure' from command line to 'False'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'ament_cmake_args' from command line to 'None'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'catkin_cmake_args' from command line to 'None'
+[0.335s] Level 5:colcon.colcon_core.verb:set package 'wheelchair' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.335s] DEBUG:colcon.colcon_core.verb:Building package 'wheelchair' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tomin/wheelchair_ws/src/build/wheelchair', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tomin/wheelchair_ws/src/install/wheelchair', 'merge_install': False, 'path': '/home/tomin/wheelchair_ws/src/wheelchair', 'symlink_install': False, 'test_result_base': None}
+[0.335s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.336s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.336s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tomin/wheelchair_ws/src/wheelchair' with build type 'ament_cmake'
+[0.336s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tomin/wheelchair_ws/src/wheelchair'
+[0.338s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.338s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.338s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.346s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tomin/wheelchair_ws/src/build/wheelchair': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake /home/tomin/wheelchair_ws/src/wheelchair -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_INSTALL_PREFIX=/home/tomin/wheelchair_ws/src/install/wheelchair
+[1.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tomin/wheelchair_ws/src/build/wheelchair' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake /home/tomin/wheelchair_ws/src/wheelchair -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_INSTALL_PREFIX=/home/tomin/wheelchair_ws/src/install/wheelchair
+[1.525s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tomin/wheelchair_ws/src/build/wheelchair': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --build /home/tomin/wheelchair_ws/src/build/wheelchair -- -j16 -l16
+[1.598s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tomin/wheelchair_ws/src/build/wheelchair' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --build /home/tomin/wheelchair_ws/src/build/wheelchair -- -j16 -l16
+[1.656s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tomin/wheelchair_ws/src/build/wheelchair': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --install /home/tomin/wheelchair_ws/src/build/wheelchair
+[2.199s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wheelchair)
+[2.200s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tomin/wheelchair_ws/src/build/wheelchair' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --install /home/tomin/wheelchair_ws/src/build/wheelchair
+[2.201s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair' for CMake module files
+[2.202s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair' for CMake config files
+[2.203s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheelchair', 'cmake_prefix_path')
+[2.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/hook/cmake_prefix_path.ps1'
+[2.204s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/hook/cmake_prefix_path.dsv'
+[2.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/hook/cmake_prefix_path.sh'
+[2.205s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/lib'
+[2.205s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/bin'
+[2.205s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/lib/pkgconfig/wheelchair.pc'
+[2.205s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/lib/python3.10/site-packages'
+[2.205s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/bin'
+[2.205s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.ps1'
+[2.206s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.dsv'
+[2.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.sh'
+[2.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.bash'
+[2.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.zsh'
+[2.208s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tomin/wheelchair_ws/src/install/wheelchair/share/colcon-core/packages/wheelchair)
+[2.208s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wheelchair)
+[2.208s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair' for CMake module files
+[2.209s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair' for CMake config files
+[2.210s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheelchair', 'cmake_prefix_path')
+[2.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/hook/cmake_prefix_path.ps1'
+[2.210s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/hook/cmake_prefix_path.dsv'
+[2.211s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/hook/cmake_prefix_path.sh'
+[2.211s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/lib'
+[2.211s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/bin'
+[2.211s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/lib/pkgconfig/wheelchair.pc'
+[2.211s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/lib/python3.10/site-packages'
+[2.211s] Level 1:colcon.colcon_core.environment:checking '/home/tomin/wheelchair_ws/src/install/wheelchair/bin'
+[2.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.ps1'
+[2.212s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.dsv'
+[2.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.sh'
+[2.213s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.bash'
+[2.213s] INFO:colcon.colcon_core.shell:Creating package script '/home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.zsh'
+[2.213s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tomin/wheelchair_ws/src/install/wheelchair/share/colcon-core/packages/wheelchair)
+[2.213s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.214s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.214s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.214s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.218s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.218s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.218s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.226s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.227s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tomin/wheelchair_ws/src/install/local_setup.ps1'
+[2.227s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tomin/wheelchair_ws/src/install/_local_setup_util_ps1.py'
+[2.228s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tomin/wheelchair_ws/src/install/setup.ps1'
+[2.229s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tomin/wheelchair_ws/src/install/local_setup.sh'
+[2.230s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tomin/wheelchair_ws/src/install/_local_setup_util_sh.py'
+[2.230s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tomin/wheelchair_ws/src/install/setup.sh'
+[2.231s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tomin/wheelchair_ws/src/install/local_setup.bash'
+[2.232s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tomin/wheelchair_ws/src/install/setup.bash'
+[2.233s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tomin/wheelchair_ws/src/install/local_setup.zsh'
+[2.233s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tomin/wheelchair_ws/src/install/setup.zsh'

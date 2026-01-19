@@ -1,0 +1,189 @@
+[0.000000] (-) TimerEvent: {}
+[0.000229] (wheelchair) JobQueued: {'identifier': 'wheelchair', 'dependencies': OrderedDict()}
+[0.000276] (wheelchair) JobStarted: {'identifier': 'wheelchair'}
+[0.006432] (wheelchair) JobProgress: {'identifier': 'wheelchair', 'progress': 'cmake'}
+[0.007000] (wheelchair) Command: {'cmd': ['/home/tomin/.local/bin/cmake', '/home/tomin/wheelchair_ws/src/wheelchair', '-DCMAKE_INSTALL_PREFIX=/home/tomin/wheelchair_ws/src/install/wheelchair'], 'cwd': '/home/tomin/wheelchair_ws/src/build/wheelchair', 'env': OrderedDict([('LINOROBOT2_BASE', '2wd'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/tomin/chair_ws/src:'), ('LANGUAGE', 'en_IN:en'), ('USER', 'tomin'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/tomin/rosdrone_ws/install/px4_ros_com/lib:/home/tomin/rosdrone_ws/install/px4_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/tomin'), ('OLDPWD', '/home/tomin/wheelchair_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1940'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/tomin/wheelchair_ws/install:/home/tomin/rosdrone_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tomin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tomin'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/tomin/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tomin/.platformio/penv/bin'), ('SESSION_MANAGER', 'local/tomin:@/tmp/.ICE-unix/1910,unix/tomin:/tmp/.ICE-unix/1910'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6013788c_cf41_4215_9944_bda10f3e87f9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YO65A3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.105'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/tomin/wheelchair_ws/install/wheelchair:/home/tomin/rosdrone_ws/install/px4_ros_com:/home/tomin/rosdrone_ws/install/px4_msgs:/home/tomin/rosdrone_ws/install/drone:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tomin/wheelchair_ws/src/build/wheelchair'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/tomin/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tomin/rosdrone_ws/install/px4_ros_com/local/lib/python3.10/dist-packages:/home/tomin/rosdrone_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/home/tomin/rosdrone_ws/install/drone/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages::/home/tomin/CARLA/PythonAPI/carla/dist/carla-0.9.15-py3.10-linux-x86_64.egg:/home/tomin/carla/PythonAPI/carla:/home/tomin/CARLA_0.9.15/PythonAPI/carla/dist/carla-0.9.15-py3.7-linux-x86_64.egg'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/tomin/wheelchair_ws/install/wheelchair:/home/tomin/rosdrone_ws/install/px4_ros_com:/home/tomin/rosdrone_ws/install/px4_msgs:/home/tomin/rosdrone_ws/install/drone:/opt/ros/humble')]), 'shell': False}
+[0.099452] (-) TimerEvent: {}
+[0.147096] (wheelchair) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199609] (-) TimerEvent: {}
+[0.254900] (wheelchair) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.264118] (wheelchair) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299767] (-) TimerEvent: {}
+[0.317177] (wheelchair) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.327537] (wheelchair) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.328381] (wheelchair) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.328997] (wheelchair) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.341255] (wheelchair) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399755] (wheelchair) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.399947] (-) TimerEvent: {}
+[0.410134] (wheelchair) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.410473] (wheelchair) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.410836] (wheelchair) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.421145] (wheelchair) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500080] (-) TimerEvent: {}
+[0.526465] (wheelchair) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[0.600259] (-) TimerEvent: {}
+[0.613493] (wheelchair) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[0.667827] (wheelchair) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.673379] (wheelchair) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.682639] (wheelchair) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.695562] (wheelchair) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.700345] (-) TimerEvent: {}
+[0.711795] (wheelchair) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.761429] (wheelchair) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.764738] (wheelchair) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.790454] (wheelchair) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.800256] (wheelchair) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.800390] (-) TimerEvent: {}
+[0.859056] (wheelchair) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.859628] (wheelchair) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[0.900502] (-) TimerEvent: {}
+[0.921468] (wheelchair) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2")\n'}
+[0.922578] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[0.936269] (wheelchair) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[1.000627] (-) TimerEvent: {}
+[1.044477] (wheelchair) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0")\n'}
+[1.094535] (wheelchair) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0")\n'}
+[1.094907] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/dart/cmake/DARTFindBoost.cmake:20 (find_package):\n'}
+[1.095015] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.095082] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.095142] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.095199] (wheelchair) StderrLine: {'line': b'\n'}
+[1.095275] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.095325] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/dart_dartComponent.cmake:6 (include)\n'}
+[1.095348] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:73 (include)\n'}
+[1.095370] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:133 (dart_traverse_components)\n'}
+[1.095393] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:181 (dart_package_init)\n'}
+[1.095416] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:166 (find_package)\n'}
+[1.095438] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.095459] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.095482] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.095504] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[1.095526] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:10 (find_package)\n'}
+[1.095548] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.095570] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[1.100681] (-) TimerEvent: {}
+[1.119727] (wheelchair) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart\n'}
+[1.126585] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:197 (find_package):\n'}
+[1.126733] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.126818] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.126883] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.126958] (wheelchair) StderrLine: {'line': b'\n'}
+[1.127024] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.127081] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.127136] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.127193] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.127269] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[1.127328] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:10 (find_package)\n'}
+[1.127382] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.127435] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[1.156458] (wheelchair) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time\n'}
+[1.177747] (wheelchair) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4")\n'}
+[1.184067] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.192749] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[1.194437] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[1.194699] (wheelchair) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[1.199438] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[1.200747] (-) TimerEvent: {}
+[1.211351] (wheelchair) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[1.244130] (wheelchair) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[1.256500] (wheelchair) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[1.256785] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:309 (find_package):\n'}
+[1.256929] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.257009] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.257076] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.257135] (wheelchair) StderrLine: {'line': b'\n'}
+[1.257194] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.257273] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:222 (find_package)\n'}
+[1.257332] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.257387] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.257425] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.257448] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[1.257469] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:10 (find_package)\n'}
+[1.257491] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.257514] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[1.260148] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:318 (find_package):\n'}
+[1.260296] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.260383] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.260460] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.260522] (wheelchair) StderrLine: {'line': b'\n'}
+[1.260579] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.260634] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:222 (find_package)\n'}
+[1.260690] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.260746] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.260802] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.260856] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[1.260911] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:10 (find_package)\n'}
+[1.260966] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.261017] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[1.263187] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[1.270802] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[1.270945] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[1.278412] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[1.278554] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[1.285863] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[1.286004] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[1.293518] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[1.293658] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[1.300922] (-) TimerEvent: {}
+[1.301117] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[1.301251] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[1.308420] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[1.401036] (-) TimerEvent: {}
+[1.464649] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.467857] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[1.468297] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[1.487261] (wheelchair) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3")\n'}
+[1.497823] (wheelchair) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[1.501112] (-) TimerEvent: {}
+[1.501974] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[1.516564] (wheelchair) StdoutLine: {'line': b'--   Found libzmq, version 4.3.4\n'}
+[1.551090] (wheelchair) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4")\n'}
+[1.556025] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[1.570256] (wheelchair) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[1.601198] (-) TimerEvent: {}
+[1.601604] (wheelchair) StdoutLine: {'line': b'-- Found UUID: TRUE\n'}
+[1.604517] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[1.604668] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[1.621044] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.626317] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[1.640974] (wheelchair) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[1.674637] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[1.677751] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[1.677892] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[1.678253] (wheelchair) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[1.679505] (wheelchair) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[1.680447] (wheelchair) StdoutLine: {'line': b'-- Found DL: TRUE\n'}
+[1.691580] (wheelchair) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0")\n'}
+[1.692161] (wheelchair) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[1.694884] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[1.695026] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[1.695271] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.698738] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[1.698854] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[1.701223] (-) TimerEvent: {}
+[1.779400] (wheelchair) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")\n'}
+[1.782780] (wheelchair) StderrLine: {'line': b'\x1b[31mCMake Error at /usr/lib/x86_64-linux-gnu/cmake/jsoncpp/jsoncppConfig.cmake:2 (cmake_policy):\n'}
+[1.782881] (wheelchair) StderrLine: {'line': b'  Compatibility with CMake < 3.5 has been removed from CMake.\n'}
+[1.782946] (wheelchair) StderrLine: {'line': b'\n'}
+[1.783009] (wheelchair) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[1.783073] (wheelchair) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[1.783136] (wheelchair) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[1.783195] (wheelchair) StderrLine: {'line': b'\n'}
+[1.783267] (wheelchair) StderrLine: {'line': b'  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.\n'}
+[1.783327] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.783390] (wheelchair) StderrLine: {'line': b'  /usr/share/cmake/ignition-cmake2/cmake2/FindJSONCPP.cmake:34 (find_package)\n'}
+[1.783502] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/ignition-fuel_tools4/ignition-fuel_tools4-config.cmake:94 (find_package)\n'}
+[1.783560] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:260 (find_package)\n'}
+[1.783616] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.783671] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.783727] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.783783] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[1.783838] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:10 (find_package)\n'}
+[1.783892] (wheelchair) StderrLine: {'line': b'\n'}
+[1.783947] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[1.784001] (wheelchair) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.792608] (wheelchair) CommandEnded: {'returncode': 1}
+[1.801300] (-) TimerEvent: {}
+[1.851215] (wheelchair) JobEnded: {'identifier': 'wheelchair', 'rc': 1}
+[1.861829] (-) EventReactorShutdown: {}

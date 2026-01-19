@@ -1,0 +1,329 @@
+[0.009s] Invoking command in '/home/tomin/wheelchair_ws/src/build/wheelchair': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake /home/tomin/wheelchair_ws/src/wheelchair -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_INSTALL_PREFIX=/home/tomin/wheelchair_ws/src/install/wheelchair
+[0.071s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.215s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.220s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.247s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.249s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.253s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.260s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.270s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.296s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.297s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.311s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.360s] [0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/simbody/SimbodyTargets.cmake:7 (cmake_policy):
+[0.360s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.360s]   CMake.
+[0.360s] 
+[0.360s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.360s]   to tell CMake that the project requires at least <min> but has been updated
+[0.360s]   to work with policies introduced by <max> or earlier.
+[0.360s] Call Stack (most recent call first):
+[0.360s]   /usr/lib/x86_64-linux-gnu/cmake/simbody/SimbodyConfig.cmake:105 (include)
+[0.360s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:160 (find_package)
+[0.361s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[0.361s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.361s]   /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.361s]   /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)
+[0.361s]   CMakeLists.txt:15 (find_package)
+[0.361s] 
+[0.361s] [0m
+[0.371s] [33mCMake Warning (dev) at /usr/share/dart/cmake/DARTFindBoost.cmake:20 (find_package):
+[0.371s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.371s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.371s]   set the policy and suppress this warning.
+[0.371s] 
+[0.371s] Call Stack (most recent call first):
+[0.371s]   /usr/share/dart/cmake/dart_dartComponent.cmake:6 (include)
+[0.371s]   /usr/share/dart/cmake/DARTConfig.cmake:73 (include)
+[0.371s]   /usr/share/dart/cmake/DARTConfig.cmake:133 (dart_traverse_components)
+[0.372s]   /usr/share/dart/cmake/DARTConfig.cmake:181 (dart_package_init)
+[0.372s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:166 (find_package)
+[0.372s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[0.372s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.372s]   /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.372s]   /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)
+[0.372s]   CMakeLists.txt:15 (find_package)
+[0.372s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.372s] [0m
+[0.379s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart
+[0.386s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:197 (find_package):
+[0.387s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.387s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.387s]   set the policy and suppress this warning.
+[0.387s] 
+[0.387s] Call Stack (most recent call first):
+[0.387s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[0.387s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.387s]   /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.387s]   /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)
+[0.387s]   CMakeLists.txt:15 (find_package)
+[0.387s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.387s] [0m
+[0.405s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4")
+[0.406s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.409s] -- Searching for dependencies of ignition-math6
+[0.411s] -- Looking for OGRE...
+[0.416s] -- Found Ogre Ghadamon (1.9.0)
+[0.416s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.416s] [33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:309 (find_package):
+[0.416s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.416s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.416s]   set the policy and suppress this warning.
+[0.416s] 
+[0.416s] Call Stack (most recent call first):
+[0.416s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:222 (find_package)
+[0.416s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[0.416s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.416s]   /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.416s]   /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)
+[0.416s]   CMakeLists.txt:15 (find_package)
+[0.416s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.416s] [0m
+[0.420s] [33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:318 (find_package):
+[0.420s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.420s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.420s]   set the policy and suppress this warning.
+[0.420s] 
+[0.421s] Call Stack (most recent call first):
+[0.421s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:222 (find_package)
+[0.421s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[0.421s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.421s]   /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.421s]   /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)
+[0.421s]   CMakeLists.txt:15 (find_package)
+[0.421s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.421s] [0m
+[0.424s] -- Looking for OGRE_Paging...
+[0.424s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.424s] -- Looking for OGRE_Terrain...
+[0.424s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.424s] -- Looking for OGRE_Property...
+[0.425s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.425s] -- Looking for OGRE_RTShaderSystem...
+[0.425s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.425s] -- Looking for OGRE_Volume...
+[0.425s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.425s] -- Looking for OGRE_Overlay...
+[0.425s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[0.620s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.621s] -- Looking for ignition-transport8 -- found version 8.2.1
+[0.621s] -- Searching for dependencies of ignition-transport8
+[0.641s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3")
+[0.654s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.660s] -- Checking for module 'libzmq >= 4'
+[0.674s] --   Found libzmq, version 4.3.4
+[0.713s] -- Checking for module 'uuid'
+[0.725s] --   Found uuid, version 2.37.2
+[0.753s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.753s] -- Searching for dependencies of ignition-msgs5
+[0.773s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.777s] -- Checking for module 'tinyxml2'
+[0.790s] --   Found tinyxml2, version 9.0.0
+[0.820s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.820s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.821s] -- Searching for dependencies of ignition-common3
+[0.821s] -- Looking for dlfcn.h - found
+[0.821s] -- Looking for libdl - found
+[0.833s] -- Searching for <ignition-common3> component [graphics]
+[0.833s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[0.834s] -- Searching for dependencies of ignition-common3-graphics
+[0.834s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.835s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[0.835s] -- Searching for dependencies of ignition-fuel_tools4
+[0.874s] [0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/jsoncpp/jsoncppConfig.cmake:2 (cmake_policy):
+[0.874s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.874s]   CMake.
+[0.874s] 
+[0.874s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.875s]   to tell CMake that the project requires at least <min> but has been updated
+[0.875s]   to work with policies introduced by <max> or earlier.
+[0.875s] Call Stack (most recent call first):
+[0.875s]   /usr/share/cmake/ignition-cmake2/cmake2/FindJSONCPP.cmake:34 (find_package)
+[0.875s]   /usr/lib/x86_64-linux-gnu/cmake/ignition-fuel_tools4/ignition-fuel_tools4-config.cmake:94 (find_package)
+[0.875s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:260 (find_package)
+[0.875s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[0.875s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.875s]   /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.875s]   /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)
+[0.875s]   CMakeLists.txt:15 (find_package)
+[0.875s] 
+[0.875s] [0m
+[0.880s] -- Checking for module 'jsoncpp'
+[0.892s] --   Found jsoncpp, version 1.9.5
+[0.924s] -- Found JSONCPP: TRUE
+[0.929s] -- Checking for module 'libzip'
+[0.942s] --   Found libzip, version 1.7.3
+[0.976s] -- Found ZIP: TRUE
+[0.977s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.977s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.977s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.981s] -- Gazebo version: 11.14
+[0.981s] -- Checking for module 'tbb'
+[0.995s] --   Found tbb, version 2021.5.0
+[1.029s] -- Found gazebo_ros_pkgs: 3.9.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)
+[1.031s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.124s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.132s] -- Added test 'lint_cmake' to check CMake code style
+[1.136s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.166s] -- Added test 'xmllint' to check XML markup files
+[1.168s] -- Configuring done (1.1s)
+[1.174s] -- Generating done (0.0s)
+[1.175s] -- Build files have been written to: /home/tomin/wheelchair_ws/src/build/wheelchair
+[1.186s] Invoked command in '/home/tomin/wheelchair_ws/src/build/wheelchair' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake /home/tomin/wheelchair_ws/src/wheelchair -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_INSTALL_PREFIX=/home/tomin/wheelchair_ws/src/install/wheelchair
+[1.187s] Invoking command in '/home/tomin/wheelchair_ws/src/build/wheelchair': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --build /home/tomin/wheelchair_ws/src/build/wheelchair -- -j16 -l16
+[1.261s] Invoked command in '/home/tomin/wheelchair_ws/src/build/wheelchair' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --build /home/tomin/wheelchair_ws/src/build/wheelchair -- -j16 -l16
+[1.319s] Invoking command in '/home/tomin/wheelchair_ws/src/build/wheelchair': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --install /home/tomin/wheelchair_ws/src/build/wheelchair
+[1.376s] -- Install configuration: ""
+[1.376s] -- Execute custom install script
+[1.377s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/ign_launch.py
+[1.380s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/imu_viz.launch.py
+[1.383s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/launch.py
+[1.386s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/navigation.launch.py
+[1.388s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/real_robot_viz.launch.py
+[1.392s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/real_slam.launch.py
+[1.394s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/slam.launch.py
+[1.397s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/teleop.launch.py
+[1.401s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/base_link.STL
+[1.405s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/front_left_wheel.STL
+[1.409s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/front_right_wheel.STL
+[1.413s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/left_wheel.STL
+[1.416s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/right_wheel.STL
+[1.419s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/small_left.STL
+[1.422s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/small_right.STL
+[1.426s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/.DS_Store
+[1.428s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/materials/.DS_Store
+[1.432s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/materials/textures/aws_robomaker_warehouse_Bucket_01.png
+[1.435s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/meshes/aws_robomaker_warehouse_Bucket_01_collision.DAE
+[1.438s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/meshes/aws_robomaker_warehouse_Bucket_01_visual.DAE
+[1.441s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/model.config
+[1.444s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/model.sdf
+[1.447s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/.DS_Store
+[1.451s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/.DS_Store
+[1.453s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/.DS_Store
+[1.457s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_01.png
+[1.460s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_02.png
+[1.463s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_03.png
+[1.466s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/meshes/aws_robomaker_warehouse_ClutteringA_01_collision.DAE
+[1.469s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/meshes/aws_robomaker_warehouse_ClutteringA_01_visual.DAE
+[1.472s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/model.config
+[1.475s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/model.sdf
+[1.478s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/materials/textures/aws_robomaker_warehouse_ClutteringC_01.png
+[1.482s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/materials/textures/aws_robomaker_warehouse_ClutteringC_02.png
+[1.485s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/meshes/aws_robomaker_warehouse_ClutteringC_01_collision.DAE
+[1.489s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/meshes/aws_robomaker_warehouse_ClutteringC_01_visual.DAE
+[1.492s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/model.config
+[1.494s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/model.sdf
+[1.498s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/materials/textures/aws_robomaker_warehouse_ClutteringD_01.png
+[1.501s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/materials/textures/aws_robomaker_warehouse_ClutteringD_02.png
+[1.505s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/meshes/aws_robomaker_warehouse_ClutteringD_01_collision.DAE
+[1.508s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/meshes/aws_robomaker_warehouse_ClutteringD_01_visual.DAE
+[1.511s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/model.config
+[1.513s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/model.sdf
+[1.516s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/.DS_Store
+[1.519s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_01.png
+[1.522s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_02.png
+[1.525s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_03.png
+[1.527s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_03.psd
+[1.531s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_04.png
+[1.534s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_collision.DAE
+[1.536s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_visual.DAE
+[1.540s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/model.config
+[1.544s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/model.sdf
+[1.547s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/materials/textures/aws_robomaker_warehouse_GroundB_01.png
+[1.550s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/materials/textures/aws_robomaker_warehouse_GroundB_02.png
+[1.554s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/meshes/aws_robomaker_warehouse_GroundB_01_collision.DAE
+[1.557s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/meshes/aws_robomaker_warehouse_GroundB_01_visual.DAE
+[1.559s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/model.config
+[1.563s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/model.sdf
+[1.566s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/materials/textures/aws_robomaker_warehouse_Lamp_01.png
+[1.570s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/meshes/aws_robomaker_warehouse_Lamp_01_collision.DAE
+[1.574s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/meshes/aws_robomaker_warehouse_Lamp_01_visual.DAE
+[1.577s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/model.config
+[1.580s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/model.sdf
+[1.583s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/.DS_Store
+[1.587s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/materials/.DS_Store
+[1.589s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/materials/textures/aws_robomaker_warehouse_PalletJackB_01.png
+[1.591s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/materials/textures/aws_robomaker_warehouse_PalletJackB_02.png
+[1.595s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/meshes/aws_robomaker_warehouse_PalletJackB_01_collision.DAE
+[1.598s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/meshes/aws_robomaker_warehouse_PalletJackB_01_visual.DAE
+[1.602s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/model.config
+[1.604s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/model.sdf
+[1.607s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/materials/textures/aws_robomaker_warehouse_RoofB_01.png
+[1.614s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/meshes/aws_robomaker_warehouse_RoofB_01_collision.DAE
+[1.618s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/meshes/aws_robomaker_warehouse_RoofB_01_visual.DAE
+[1.620s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/model.config
+[1.623s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/model.sdf
+[1.627s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_01.png
+[1.630s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_02.png
+[1.633s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_03.png
+[1.637s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_04.png
+[1.640s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/meshes/aws_robomaker_warehouse_ShelfD_01_collision.DAE
+[1.643s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/meshes/aws_robomaker_warehouse_ShelfD_01_visual.DAE
+[1.646s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/model.config
+[1.648s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/model.sdf
+[1.652s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/.DS_Store
+[1.654s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/.DS_Store
+[1.657s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_01.png
+[1.659s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_02.png
+[1.663s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_03.png
+[1.666s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_04.png
+[1.669s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_collision.DAE
+[1.672s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_visual.DAE
+[1.674s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/model.config
+[1.677s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/model.sdf
+[1.680s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_01.png
+[1.683s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_02.png
+[1.687s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_03.png
+[1.690s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/meshes/aws_robomaker_warehouse_ShelfF_01_collision.DAE
+[1.693s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/meshes/aws_robomaker_warehouse_ShelfF_01_visual.DAE
+[1.697s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/model.config
+[1.701s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/model.sdf
+[1.704s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/materials/textures/aws_robomaker_warehouse_TrashCanC_01.png
+[1.708s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/meshes/aws_robomaker_warehouse_TrashCanC_01_collision.DAE
+[1.711s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/meshes/aws_robomaker_warehouse_TrashCanC_01_visual.DAE
+[1.714s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/model.config
+[1.717s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/model.sdf
+[1.720s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/materials/textures/aws_robomaker_warehouse_WallB_01.png
+[1.724s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/meshes/aws_robomaker_warehouse_WallB_01_collision.DAE
+[1.727s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/meshes/aws_robomaker_warehouse_WallB_01_visual.DAE
+[1.730s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/model.config
+[1.734s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/model.sdf
+[1.737s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/diff_robot.urdf
+[1.742s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/ign_robot.urdf
+[1.747s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/rviz.rviz
+[1.750s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/turtlebot3_navigation.rviz
+[1.752s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/urdf_config.rviz
+[1.755s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/zaaaa.xml
+[1.758s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//worlds/maze.sdf
+[1.762s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//maps/my_map.pgm
+[1.765s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//maps/my_map.yaml
+[1.769s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/bridge.yaml
+[1.772s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/ekf.yaml
+[1.774s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/frames_2025-12-14_19.48.29.gv
+[1.777s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/frames_2025-12-14_19.48.29.pdf
+[1.781s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/imu_viz.rviz
+[1.784s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/joystick_params.yaml
+[1.787s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/nav2_params.yaml
+[1.790s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/slam_toolbox_params.yaml
+[1.793s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/slam_viz.rviz
+[1.796s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/keyboard_map_saver.py
+[1.799s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/wheelchair_keyboard.py
+[1.803s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/wheelchair_joystick.py
+[1.806s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/launch_slam.sh
+[1.810s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/test_a1m8.sh
+[1.813s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/ament_index/resource_index/package_run_dependencies/wheelchair
+[1.816s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/ament_index/resource_index/parent_prefix_path/wheelchair
+[1.820s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/ament_prefix_path.sh
+[1.822s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/ament_prefix_path.dsv
+[1.825s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/path.sh
+[1.829s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/path.dsv
+[1.832s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.bash
+[1.835s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.sh
+[1.839s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.zsh
+[1.842s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.dsv
+[1.846s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.dsv
+[1.848s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/ament_index/resource_index/packages/wheelchair
+[1.851s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/cmake/wheelchairConfig.cmake
+[1.854s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/cmake/wheelchairConfig-version.cmake
+[1.857s] -- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.xml
+[1.863s] Invoked command in '/home/tomin/wheelchair_ws/src/build/wheelchair' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/tomin/.local/bin/cmake --install /home/tomin/wheelchair_ws/src/build/wheelchair

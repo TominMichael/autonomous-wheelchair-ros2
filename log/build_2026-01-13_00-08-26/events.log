@@ -1,0 +1,359 @@
+[0.000000] (-) TimerEvent: {}
+[0.000199] (-) JobUnselected: {'identifier': 'micro_ros_agent'}
+[0.000222] (-) JobUnselected: {'identifier': 'micro_ros_msgs'}
+[0.000238] (-) JobUnselected: {'identifier': 'micro_ros_setup'}
+[0.000254] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.000271] (wheelchair) JobQueued: {'identifier': 'wheelchair', 'dependencies': OrderedDict()}
+[0.000290] (wheelchair) JobStarted: {'identifier': 'wheelchair'}
+[0.006262] (wheelchair) JobProgress: {'identifier': 'wheelchair', 'progress': 'cmake'}
+[0.006959] (wheelchair) Command: {'cmd': ['/home/tomin/.local/bin/cmake', '/home/tomin/wheelchair_ws/src/wheelchair', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/tomin/wheelchair_ws/src/install/wheelchair'], 'cwd': '/home/tomin/wheelchair_ws/src/build/wheelchair', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/tomin/chair_ws/src:/home/tomin/chair_ws/src:'), ('LANGUAGE', 'en_IN:en'), ('USER', 'tomin'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/tomin'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('OLDPWD', '/home/tomin/wheelchair_ws/src/wheelchair/scripts'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '2232'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2414'), ('BUNDLED_DEBUGPY_PATH', '/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16124'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tomin'), ('JOURNAL_STREAM', '8:14960'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tomin'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/tomin/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/lib/ccache:/home/tomin/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/opt/ros/humble/bin:/usr/lib/ccache:/home/tomin/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tomin/.platformio/penv/bin:/home/tomin/Micro-XRCE-DDS-Gen/scripts:/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/home/tomin/.platformio/penv/bin:/home/tomin/Micro-XRCE-DDS-Gen/scripts'), ('SESSION_MANAGER', 'local/tomin:@/tmp/.ICE-unix/2379,unix/tomin:/tmp/.ICE-unix/2379'), ('INVOCATION_ID', 'a57669114b2e4649bf4be9d9435eda65'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-8ff6a9b541afab46.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/tomin/.config/Antigravity/User/workspaceStorage/c7bf7a29f810174e75e6dd85008340b2/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0DG7I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0d31078062.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GZ_VERSION', 'harmonic'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tomin/wheelchair_ws/src/build/wheelchair'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/tomin/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.071306] (wheelchair) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099107] (-) TimerEvent: {}
+[0.199357] (-) TimerEvent: {}
+[0.215457] (wheelchair) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.220467] (wheelchair) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[0.247015] (wheelchair) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.248816] (wheelchair) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.253154] (wheelchair) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.260243] (wheelchair) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.269745] (wheelchair) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.296168] (wheelchair) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.297107] (wheelchair) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.299426] (-) TimerEvent: {}
+[0.310979] (wheelchair) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.359805] (wheelchair) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/simbody/SimbodyTargets.cmake:7 (cmake_policy):\n'}
+[0.360065] (wheelchair) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.360176] (wheelchair) StderrLine: {'line': b'  CMake.\n'}
+[0.360268] (wheelchair) StderrLine: {'line': b'\n'}
+[0.360346] (wheelchair) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.360424] (wheelchair) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.360496] (wheelchair) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.360566] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.360635] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/simbody/SimbodyConfig.cmake:105 (include)\n'}
+[0.360708] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:160 (find_package)\n'}
+[0.360803] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[0.360890] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[0.360966] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.361042] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[0.361113] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:15 (find_package)\n'}
+[0.361203] (wheelchair) StderrLine: {'line': b'\n'}
+[0.361288] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[0.371335] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/dart/cmake/DARTFindBoost.cmake:20 (find_package):\n'}
+[0.371499] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[0.371546] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[0.371585] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[0.371622] (wheelchair) StderrLine: {'line': b'\n'}
+[0.371657] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.371687] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/dart_dartComponent.cmake:6 (include)\n'}
+[0.371717] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:73 (include)\n'}
+[0.371760] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:133 (dart_traverse_components)\n'}
+[0.371796] (wheelchair) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:181 (dart_package_init)\n'}
+[0.371828] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:166 (find_package)\n'}
+[0.371858] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[0.371891] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[0.371922] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.371954] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[0.371998] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:15 (find_package)\n'}
+[0.372032] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.372063] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[0.378568] (wheelchair) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart\n'}
+[0.386528] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:197 (find_package):\n'}
+[0.386770] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[0.386850] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[0.386910] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[0.386956] (wheelchair) StderrLine: {'line': b'\n'}
+[0.386994] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.387030] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[0.387064] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[0.387097] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.387130] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[0.387161] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:15 (find_package)\n'}
+[0.387192] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.387229] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[0.399545] (-) TimerEvent: {}
+[0.405123] (wheelchair) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4")\n'}
+[0.406149] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.409614] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[0.410679] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[0.415830] (wheelchair) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[0.415987] (wheelchair) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[0.416126] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:309 (find_package):\n'}
+[0.416177] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[0.416215] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[0.416251] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[0.416285] (wheelchair) StderrLine: {'line': b'\n'}
+[0.416319] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.416353] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:222 (find_package)\n'}
+[0.416386] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[0.416416] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[0.416447] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.416479] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[0.416509] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:15 (find_package)\n'}
+[0.416541] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.416577] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[0.420406] (wheelchair) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:318 (find_package):\n'}
+[0.420647] (wheelchair) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[0.420687] (wheelchair) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[0.420719] (wheelchair) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[0.420757] (wheelchair) StderrLine: {'line': b'\n'}
+[0.420788] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.420815] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:222 (find_package)\n'}
+[0.420852] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[0.420879] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[0.420905] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.420932] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[0.420958] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:15 (find_package)\n'}
+[0.420984] (wheelchair) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.421010] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[0.424036] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[0.424279] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[0.424444] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[0.424563] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[0.424675] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[0.424793] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[0.424905] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[0.424997] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[0.425083] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[0.425168] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[0.425205] (wheelchair) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[0.425241] (wheelchair) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[0.499658] (-) TimerEvent: {}
+[0.599943] (-) TimerEvent: {}
+[0.620525] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.620875] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[0.621338] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[0.641396] (wheelchair) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3")\n'}
+[0.654383] (wheelchair) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[0.660262] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[0.674594] (wheelchair) StdoutLine: {'line': b'--   Found libzmq, version 4.3.4\n'}
+[0.700084] (-) TimerEvent: {}
+[0.713664] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[0.724939] (wheelchair) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[0.752761] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[0.753077] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[0.773456] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.777431] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[0.789933] (wheelchair) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[0.800266] (-) TimerEvent: {}
+[0.820348] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[0.820728] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[0.820973] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[0.821154] (wheelchair) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[0.821239] (wheelchair) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[0.833306] (wheelchair) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[0.833656] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[0.833892] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[0.834323] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.835184] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[0.835380] (wheelchair) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[0.874145] (wheelchair) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/jsoncpp/jsoncppConfig.cmake:2 (cmake_policy):\n'}
+[0.874410] (wheelchair) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.874520] (wheelchair) StderrLine: {'line': b'  CMake.\n'}
+[0.874618] (wheelchair) StderrLine: {'line': b'\n'}
+[0.874701] (wheelchair) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.874806] (wheelchair) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.874892] (wheelchair) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.874968] (wheelchair) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.875044] (wheelchair) StderrLine: {'line': b'  /usr/share/cmake/ignition-cmake2/cmake2/FindJSONCPP.cmake:34 (find_package)\n'}
+[0.875117] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/ignition-fuel_tools4/ignition-fuel_tools4-config.cmake:94 (find_package)\n'}
+[0.875208] (wheelchair) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:260 (find_package)\n'}
+[0.875253] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[0.875294] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[0.875334] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[0.875378] (wheelchair) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[0.875433] (wheelchair) StderrLine: {'line': b'  CMakeLists.txt:15 (find_package)\n'}
+[0.875474] (wheelchair) StderrLine: {'line': b'\n'}
+[0.875514] (wheelchair) StderrLine: {'line': b'\x1b[0m\n'}
+[0.880140] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[0.892523] (wheelchair) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[0.900393] (-) TimerEvent: {}
+[0.924629] (wheelchair) StdoutLine: {'line': b'-- Found JSONCPP: TRUE\n'}
+[0.929394] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[0.941705] (wheelchair) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[0.976521] (wheelchair) StdoutLine: {'line': b'-- Found ZIP: TRUE\n'}
+[0.976945] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[0.977298] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.977630] (wheelchair) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[0.981346] (wheelchair) StdoutLine: {'line': b'-- Gazebo version: 11.14\n'}
+[0.981654] (wheelchair) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[0.995096] (wheelchair) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[1.000479] (-) TimerEvent: {}
+[1.028828] (wheelchair) StdoutLine: {'line': b'-- Found gazebo_ros_pkgs: 3.9.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)\n'}
+[1.030940] (wheelchair) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.100688] (-) TimerEvent: {}
+[1.124427] (wheelchair) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.132013] (wheelchair) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.135889] (wheelchair) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.166416] (wheelchair) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.168021] (wheelchair) StdoutLine: {'line': b'-- Configuring done (1.1s)\n'}
+[1.173969] (wheelchair) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.175488] (wheelchair) StdoutLine: {'line': b'-- Build files have been written to: /home/tomin/wheelchair_ws/src/build/wheelchair\n'}
+[1.186053] (wheelchair) CommandEnded: {'returncode': 0}
+[1.186662] (wheelchair) JobProgress: {'identifier': 'wheelchair', 'progress': 'build'}
+[1.187489] (wheelchair) Command: {'cmd': ['/home/tomin/.local/bin/cmake', '--build', '/home/tomin/wheelchair_ws/src/build/wheelchair', '--', '-j16', '-l16'], 'cwd': '/home/tomin/wheelchair_ws/src/build/wheelchair', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/tomin/chair_ws/src:/home/tomin/chair_ws/src:'), ('LANGUAGE', 'en_IN:en'), ('USER', 'tomin'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/tomin'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('OLDPWD', '/home/tomin/wheelchair_ws/src/wheelchair/scripts'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '2232'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2414'), ('BUNDLED_DEBUGPY_PATH', '/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16124'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tomin'), ('JOURNAL_STREAM', '8:14960'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tomin'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/tomin/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/lib/ccache:/home/tomin/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/opt/ros/humble/bin:/usr/lib/ccache:/home/tomin/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tomin/.platformio/penv/bin:/home/tomin/Micro-XRCE-DDS-Gen/scripts:/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/home/tomin/.platformio/penv/bin:/home/tomin/Micro-XRCE-DDS-Gen/scripts'), ('SESSION_MANAGER', 'local/tomin:@/tmp/.ICE-unix/2379,unix/tomin:/tmp/.ICE-unix/2379'), ('INVOCATION_ID', 'a57669114b2e4649bf4be9d9435eda65'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-8ff6a9b541afab46.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/tomin/.config/Antigravity/User/workspaceStorage/c7bf7a29f810174e75e6dd85008340b2/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0DG7I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0d31078062.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GZ_VERSION', 'harmonic'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tomin/wheelchair_ws/src/build/wheelchair'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/tomin/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.200784] (-) TimerEvent: {}
+[1.261095] (wheelchair) CommandEnded: {'returncode': 0}
+[1.261997] (wheelchair) JobProgress: {'identifier': 'wheelchair', 'progress': 'install'}
+[1.300910] (-) TimerEvent: {}
+[1.318788] (wheelchair) Command: {'cmd': ['/home/tomin/.local/bin/cmake', '--install', '/home/tomin/wheelchair_ws/src/build/wheelchair'], 'cwd': '/home/tomin/wheelchair_ws/src/build/wheelchair', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/tomin/chair_ws/src:/home/tomin/chair_ws/src:'), ('LANGUAGE', 'en_IN:en'), ('USER', 'tomin'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/tomin'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('OLDPWD', '/home/tomin/wheelchair_ws/src/wheelchair/scripts'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '2232'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2414'), ('BUNDLED_DEBUGPY_PATH', '/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16124'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tomin'), ('JOURNAL_STREAM', '8:14960'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tomin'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/tomin/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/lib/ccache:/home/tomin/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/opt/ros/humble/bin:/usr/lib/ccache:/home/tomin/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tomin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tomin/.platformio/penv/bin:/home/tomin/Micro-XRCE-DDS-Gen/scripts:/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/home/tomin/.platformio/penv/bin:/home/tomin/Micro-XRCE-DDS-Gen/scripts'), ('SESSION_MANAGER', 'local/tomin:@/tmp/.ICE-unix/2379,unix/tomin:/tmp/.ICE-unix/2379'), ('INVOCATION_ID', 'a57669114b2e4649bf4be9d9435eda65'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tomin/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-8ff6a9b541afab46.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/tomin/.config/Antigravity/User/workspaceStorage/c7bf7a29f810174e75e6dd85008340b2/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0DG7I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0d31078062.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GZ_VERSION', 'harmonic'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tomin/wheelchair_ws/src/build/wheelchair'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/tomin/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.376446] (wheelchair) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.376681] (wheelchair) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.377048] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/ign_launch.py\n'}
+[1.380092] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/imu_viz.launch.py\n'}
+[1.382805] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/launch.py\n'}
+[1.385997] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/navigation.launch.py\n'}
+[1.388426] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/real_robot_viz.launch.py\n'}
+[1.391870] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/real_slam.launch.py\n'}
+[1.394382] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/slam.launch.py\n'}
+[1.397557] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//launch/teleop.launch.py\n'}
+[1.400811] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/base_link.STL\n'}
+[1.401014] (-) TimerEvent: {}
+[1.405058] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/front_left_wheel.STL\n'}
+[1.409112] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/front_right_wheel.STL\n'}
+[1.413108] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/left_wheel.STL\n'}
+[1.416375] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/right_wheel.STL\n'}
+[1.418933] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/small_left.STL\n'}
+[1.421927] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//meshes/small_right.STL\n'}
+[1.425730] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/.DS_Store\n'}
+[1.428221] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/materials/.DS_Store\n'}
+[1.431536] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/materials/textures/aws_robomaker_warehouse_Bucket_01.png\n'}
+[1.435324] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/meshes/aws_robomaker_warehouse_Bucket_01_collision.DAE\n'}
+[1.437796] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/meshes/aws_robomaker_warehouse_Bucket_01_visual.DAE\n'}
+[1.441120] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/model.config\n'}
+[1.444176] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Bucket_01/model.sdf\n'}
+[1.447503] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/.DS_Store\n'}
+[1.450811] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/.DS_Store\n'}
+[1.453530] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/.DS_Store\n'}
+[1.456754] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_01.png\n'}
+[1.460524] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_02.png\n'}
+[1.462987] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_03.png\n'}
+[1.466307] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/meshes/aws_robomaker_warehouse_ClutteringA_01_collision.DAE\n'}
+[1.468755] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/meshes/aws_robomaker_warehouse_ClutteringA_01_visual.DAE\n'}
+[1.471818] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/model.config\n'}
+[1.475100] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringA_01/model.sdf\n'}
+[1.478648] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/materials/textures/aws_robomaker_warehouse_ClutteringC_01.png\n'}
+[1.482439] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/materials/textures/aws_robomaker_warehouse_ClutteringC_02.png\n'}
+[1.485015] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/meshes/aws_robomaker_warehouse_ClutteringC_01_collision.DAE\n'}
+[1.489008] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/meshes/aws_robomaker_warehouse_ClutteringC_01_visual.DAE\n'}
+[1.492013] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/model.config\n'}
+[1.494417] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringC_01/model.sdf\n'}
+[1.497885] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/materials/textures/aws_robomaker_warehouse_ClutteringD_01.png\n'}
+[1.501139] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/materials/textures/aws_robomaker_warehouse_ClutteringD_02.png\n'}
+[1.501318] (-) TimerEvent: {}
+[1.505032] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/meshes/aws_robomaker_warehouse_ClutteringD_01_collision.DAE\n'}
+[1.508545] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/meshes/aws_robomaker_warehouse_ClutteringD_01_visual.DAE\n'}
+[1.511221] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/model.config\n'}
+[1.513668] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ClutteringD_01/model.sdf\n'}
+[1.516003] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/.DS_Store\n'}
+[1.518726] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_01.png\n'}
+[1.521910] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_02.png\n'}
+[1.525290] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_03.png\n'}
+[1.527674] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_03.psd\n'}
+[1.531123] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_04.png\n'}
+[1.534220] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_collision.DAE\n'}
+[1.536627] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_visual.DAE\n'}
+[1.540041] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/model.config\n'}
+[1.544046] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_DeskC_01/model.sdf\n'}
+[1.547331] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/materials/textures/aws_robomaker_warehouse_GroundB_01.png\n'}
+[1.550484] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/materials/textures/aws_robomaker_warehouse_GroundB_02.png\n'}
+[1.554421] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/meshes/aws_robomaker_warehouse_GroundB_01_collision.DAE\n'}
+[1.556942] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/meshes/aws_robomaker_warehouse_GroundB_01_visual.DAE\n'}
+[1.559285] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/model.config\n'}
+[1.562787] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_GroundB_01/model.sdf\n'}
+[1.566620] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/materials/textures/aws_robomaker_warehouse_Lamp_01.png\n'}
+[1.569978] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/meshes/aws_robomaker_warehouse_Lamp_01_collision.DAE\n'}
+[1.573808] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/meshes/aws_robomaker_warehouse_Lamp_01_visual.DAE\n'}
+[1.576782] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/model.config\n'}
+[1.580542] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_Lamp_01/model.sdf\n'}
+[1.583146] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/.DS_Store\n'}
+[1.586860] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/materials/.DS_Store\n'}
+[1.589308] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/materials/textures/aws_robomaker_warehouse_PalletJackB_01.png\n'}
+[1.591515] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/materials/textures/aws_robomaker_warehouse_PalletJackB_02.png\n'}
+[1.595499] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/meshes/aws_robomaker_warehouse_PalletJackB_01_collision.DAE\n'}
+[1.598387] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/meshes/aws_robomaker_warehouse_PalletJackB_01_visual.DAE\n'}
+[1.601413] (-) TimerEvent: {}
+[1.601761] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/model.config\n'}
+[1.604231] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_PalletJackB_01/model.sdf\n'}
+[1.607146] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/materials/textures/aws_robomaker_warehouse_RoofB_01.png\n'}
+[1.614252] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/meshes/aws_robomaker_warehouse_RoofB_01_collision.DAE\n'}
+[1.617893] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/meshes/aws_robomaker_warehouse_RoofB_01_visual.DAE\n'}
+[1.620445] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/model.config\n'}
+[1.623302] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_RoofB_01/model.sdf\n'}
+[1.627234] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_01.png\n'}
+[1.629716] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_02.png\n'}
+[1.633580] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_03.png\n'}
+[1.636982] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_04.png\n'}
+[1.639760] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/meshes/aws_robomaker_warehouse_ShelfD_01_collision.DAE\n'}
+[1.643232] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/meshes/aws_robomaker_warehouse_ShelfD_01_visual.DAE\n'}
+[1.645758] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/model.config\n'}
+[1.648357] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfD_01/model.sdf\n'}
+[1.651931] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/.DS_Store\n'}
+[1.654438] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/.DS_Store\n'}
+[1.656914] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_01.png\n'}
+[1.659449] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_02.png\n'}
+[1.662862] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_03.png\n'}
+[1.665974] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_04.png\n'}
+[1.669307] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_collision.DAE\n'}
+[1.672007] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_visual.DAE\n'}
+[1.674467] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/model.config\n'}
+[1.676864] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfE_01/model.sdf\n'}
+[1.680277] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_01.png\n'}
+[1.683440] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_02.png\n'}
+[1.687227] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_03.png\n'}
+[1.690393] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/meshes/aws_robomaker_warehouse_ShelfF_01_collision.DAE\n'}
+[1.693621] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/meshes/aws_robomaker_warehouse_ShelfF_01_visual.DAE\n'}
+[1.697306] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/model.config\n'}
+[1.701045] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_ShelfF_01/model.sdf\n'}
+[1.701470] (-) TimerEvent: {}
+[1.704228] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/materials/textures/aws_robomaker_warehouse_TrashCanC_01.png\n'}
+[1.708199] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/meshes/aws_robomaker_warehouse_TrashCanC_01_collision.DAE\n'}
+[1.710807] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/meshes/aws_robomaker_warehouse_TrashCanC_01_visual.DAE\n'}
+[1.714151] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/model.config\n'}
+[1.717399] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_TrashCanC_01/model.sdf\n'}
+[1.720268] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/materials/textures/aws_robomaker_warehouse_WallB_01.png\n'}
+[1.723975] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/meshes/aws_robomaker_warehouse_WallB_01_collision.DAE\n'}
+[1.727123] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/meshes/aws_robomaker_warehouse_WallB_01_visual.DAE\n'}
+[1.730067] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/model.config\n'}
+[1.733649] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//models/aws_robomaker_warehouse_WallB_01/model.sdf\n'}
+[1.737420] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/diff_robot.urdf\n'}
+[1.742349] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/ign_robot.urdf\n'}
+[1.747088] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/rviz.rviz\n'}
+[1.750096] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/turtlebot3_navigation.rviz\n'}
+[1.752408] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/urdf_config.rviz\n'}
+[1.755603] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//urdf/zaaaa.xml\n'}
+[1.758309] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//worlds/maze.sdf\n'}
+[1.761825] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//maps/my_map.pgm\n'}
+[1.765396] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair//maps/my_map.yaml\n'}
+[1.769264] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/bridge.yaml\n'}
+[1.771684] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/ekf.yaml\n'}
+[1.774296] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/frames_2025-12-14_19.48.29.gv\n'}
+[1.777227] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/frames_2025-12-14_19.48.29.pdf\n'}
+[1.780697] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/imu_viz.rviz\n'}
+[1.783733] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/joystick_params.yaml\n'}
+[1.787325] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/nav2_params.yaml\n'}
+[1.790373] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/slam_toolbox_params.yaml\n'}
+[1.793255] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/config/slam_viz.rviz\n'}
+[1.796434] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/keyboard_map_saver.py\n'}
+[1.799645] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/wheelchair_keyboard.py\n'}
+[1.801595] (-) TimerEvent: {}
+[1.803097] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/wheelchair_joystick.py\n'}
+[1.805819] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/launch_slam.sh\n'}
+[1.809717] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/lib/wheelchair/test_a1m8.sh\n'}
+[1.812942] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/ament_index/resource_index/package_run_dependencies/wheelchair\n'}
+[1.816333] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/ament_index/resource_index/parent_prefix_path/wheelchair\n'}
+[1.819685] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/ament_prefix_path.sh\n'}
+[1.822404] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/ament_prefix_path.dsv\n'}
+[1.824935] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/path.sh\n'}
+[1.829052] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/environment/path.dsv\n'}
+[1.832390] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.bash\n'}
+[1.835358] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.sh\n'}
+[1.838862] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.zsh\n'}
+[1.842671] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/local_setup.dsv\n'}
+[1.845892] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.dsv\n'}
+[1.848482] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/ament_index/resource_index/packages/wheelchair\n'}
+[1.851059] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/cmake/wheelchairConfig.cmake\n'}
+[1.854242] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/cmake/wheelchairConfig-version.cmake\n'}
+[1.857463] (wheelchair) StdoutLine: {'line': b'-- Symlinking: /home/tomin/wheelchair_ws/src/install/wheelchair/share/wheelchair/package.xml\n'}
+[1.862922] (wheelchair) CommandEnded: {'returncode': 0}
+[1.876791] (wheelchair) JobEnded: {'identifier': 'wheelchair', 'rc': 0}
+[1.877516] (-) EventReactorShutdown: {}

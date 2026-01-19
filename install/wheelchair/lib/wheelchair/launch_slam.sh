@@ -1,0 +1,1 @@
+/home/tomin/wheelchair_ws/src/wheelchair/scripts/launch_slam.sh

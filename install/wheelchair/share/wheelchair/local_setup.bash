@@ -1,0 +1,1 @@
+/home/tomin/wheelchair_ws/src/build/wheelchair/ament_cmake_environment_hooks/local_setup.bash

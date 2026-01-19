@@ -1,0 +1,1 @@
+/home/tomin/wheelchair_ws/src/wheelchair/scripts/test_a1m8.sh
