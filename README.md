@@ -1,5 +1,7 @@
 # Autonomous Wheelchair ROS 2
 
+![Full Build](images/autonomous_wheelchair_full_build.JPEG)
+
 This project is a complete software and firmware stack for an autonomous, self-driving wheelchair powered by ROS 2 (Robot Operating System). It implements navigation, obstacle avoidance, continuous SLAM mapping, and low-level custom motor control over micro-ROS.
 
 ## Features
@@ -13,17 +15,17 @@ This project is a complete software and firmware stack for an autonomous, self-d
 ### Custom Hardware Electronics
 The low-level hardware relies on an ESP32 microcontroller, dual BTS7960 high-power motor drivers, a buck converter for power regulation, and an IMU. Everything is mounted natively.
 
-![Hardware Electronics](images/hardware_electronics.png)
+![Hardware Controller Board](images/hardware_controller_board.jpg)
 
 ### RViz Mapping
 Real-time SLAM (Simultaneous Localization and Mapping) maps the environment accurately, building obstacle grids on the fly as the wheelchair drives.
 
-![RViz Mapping](images/rviz_mapping.png)
+![RViz SLAM Mapping Demo](images/rviz_slam_mapping_demo.png)
 
 ### Costmap Visualization
 The ROS 2 navigation stack computes global and local costmaps. It ensures the wheelchair clears walls and obstacles while computing the optimal path down hallways.
 
-![Costmap Visualization](images/costmap_visualization.png)
+![Navigation Costmap Inflation](images/navigation_costmap_inflation.png)
 
 
 ## Project Structure
