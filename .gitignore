@@ -1,0 +1,39 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# C++ build
+*.o
+*.a
+*.so
+*.lo
+*.la
+
+# IDE / Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Qodo
+.qodo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# temp
+temp_repo_check/
+
+# PlatformIO
+.pio/
+.pio
