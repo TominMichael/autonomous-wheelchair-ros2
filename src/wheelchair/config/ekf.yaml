@@ -1,0 +1,40 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 30.0
+    two_d_mode: true
+    publish_acceleration: false
+    publish_tf: true
+    map_frame: map              # Defaults to "map"
+    odom_frame: odom            # Defaults to "odom"
+    base_link_frame: base_link  # URDF has base_link -> base_footprint, so we must link odom -> base_link
+    world_frame: odom           # Set to odom for local fusion (odom->base_link)
+
+    # --- ODOMETRY (Wheels) ---
+    # ENSURE your ESP32 publishes to this exact topic name!
+    odom0: /odom/unfiltered 
+    
+    # Config: Fuse X, Y, vX, vYaw (but NOT absolute Yaw - let IMU control it)
+    # [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    odom0_config: [true,  true,  false,
+                   false, false, false,
+                   true,  true,  false,
+                   false, false, false,
+                   false, false, false]
+    odom0_differential: false
+    odom0_queue_size: 10
+
+    # --- IMU (Gyro) ---
+    imu0: /imu
+    
+    # Config: Fuse Yaw (orientation) and vYaw (angular velocity) for rotation.
+    # IMU linear acceleration disabled (unreliable for odometry - causes drift).
+    # [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    imu0_config: [false, false, false,
+                  false, false, false,
+                  false, false, false,
+                  false, false, true,
+                  false, false, false] 
+                  
+    imu0_differential: false
+    imu0_queue_size: 10
+    imu0_remove_gravitational_acceleration: true

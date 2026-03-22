@@ -1,0 +1,28 @@
+wheelchair_joystick:
+  ros__parameters:
+    # --- JOYSTICK AXES (Xbox/PlayStation Controller) ---
+    # Axes: 0=LeftStickX, 1=LeftStickY, 2=LT, 3=RightStickX, 4=RightStickY, 5=RT
+    # Buttons: 0=A, 1=B, 2=X, 3=Y, 4=LB, 5=RB, 6=Back, 7=Start
+    
+    # LEFT STICK controls everything
+    axis_linear:
+      x: 1  # Left stick Y (up=forward, down=backward)
+    axis_angular:
+      yaw: 0  # Left stick X (left=turn left, right=turn right)
+    
+    # SPEED SCALING
+    scale_linear:
+      x: 0.5  # Max linear speed (m/s)
+    scale_angular:
+      yaw: 1.0  # Max angular speed (rad/s)
+    
+    # SAFETY: Disable button requirement (always enabled)
+    require_enable_button: false
+    enable_button: 0  # Ignored when require_enable_button is false
+    enable_turbo_button: 5  # RB = turbo mode
+    
+    # Invert axes if needed
+    inverted_reverse: false
+    
+    # Publish rate
+    publish_stamped_twist: false
