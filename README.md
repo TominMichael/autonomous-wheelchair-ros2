@@ -25,7 +25,7 @@
 ## 🚀 Demo & Preview
 
 <div align="center">
-  <img src="images/smart_wheelchair_prototype.png" alt="AI Wheelchair Prototype" width="700"/>
+  <img src="images/autonomous_wheelchair_full_build.JPEG" alt="AI Wheelchair Prototype" width="700"/>
   <p><i>The complete AI-Powered Autonomous Wheelchair prototype equipped with LiDAR, ESP32 control board, and robust motorized chassis.</i></p>
 </div>
 
